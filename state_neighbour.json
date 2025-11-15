@@ -1,0 +1,220 @@
+{
+	"states_and_territories": [
+	  {
+		"id": 1,
+		"name": "Andhra Pradesh",
+		"type": "State",
+		"neighbors": ["Telangana", "Odisha", "Karnataka", "Tamil Nadu", "Chhattisgarh"]
+	  },
+	  {
+		"id": 2,
+		"name": "Arunachal Pradesh",
+		"type": "State",
+		"neighbors": ["Assam", "Nagaland", "China", "Myanmar", "Bhutan"]
+	  },
+	  {
+		"id": 3,
+		"name": "Assam",
+		"type": "State",
+		"neighbors": ["Arunachal Pradesh", "Nagaland", "Manipur", "Mizoram", "Meghalaya"]
+	  },
+	  {
+		"id": 4,
+		"name": "Bihar",
+		"type": "State",
+		"neighbors": ["Uttar Pradesh", "Jharkhand", "West Bengal", "Nepal", "Madhya Pradesh"]
+	  },
+	  {
+		"id": 5,
+		"name": "Chhattisgarh",
+		"type": "State",
+		"neighbors": ["Madhya Pradesh", "Maharashtra", "Telangana", "Andhra Pradesh", "Odisha"]
+	  },
+	  {
+		"id": 6,
+		"name": "Goa",
+		"type": "State",
+		"neighbors": ["Maharashtra", "Karnataka", "Arabian Sea"]
+	  },
+	  {
+		"id": 7,
+		"name": "Gujarat",
+		"type": "State",
+		"neighbors": ["Rajasthan", "Madhya Pradesh", "Maharashtra", "Dadra and Nagar Haveli and Daman and Diu", "Pakistan"]
+	  },
+	  {
+		"id": 8,
+		"name": "Haryana",
+		"type": "State",
+		"neighbors": ["Punjab", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Rajasthan"]
+	  },
+	  {
+		"id": 9,
+		"name": "Himachal Pradesh",
+		"type": "State",
+		"neighbors": ["Jammu and Kashmir", "Ladakh", "Punjab", "Haryana", "Uttarakhand"]
+	  },
+	  {
+		"id": 10,
+		"name": "Jharkhand",
+		"type": "State",
+		"neighbors": ["Bihar", "Uttar Pradesh", "Chhattisgarh", "Odisha", "West Bengal"]
+	  },
+	  {
+		"id": 11,
+		"name": "Karnataka",
+		"type": "State",
+		"neighbors": ["Goa", "Maharashtra", "Telangana", "Andhra Pradesh", "Tamil Nadu"]
+	  },
+	  {
+		"id": 12,
+		"name": "Kerala",
+		"type": "State",
+		"neighbors": ["Tamil Nadu", "Karnataka", "Arabian Sea", "Lakshadweep"]
+	  },
+	  {
+		"id": 13,
+		"name": "Madhya Pradesh",
+		"type": "State",
+		"neighbors": ["Uttar Pradesh", "Chhattisgarh", "Maharashtra", "Gujarat", "Rajasthan"]
+	  },
+	  {
+		"id": 14,
+		"name": "Maharashtra",
+		"type": "State",
+		"neighbors": ["Gujarat", "Madhya Pradesh", "Chhattisgarh", "Telangana", "Karnataka"]
+	  },
+	  {
+		"id": 15,
+		"name": "Manipur",
+		"type": "State",
+		"neighbors": ["Nagaland", "Assam", "Mizoram", "Myanmar"]
+	  },
+	  {
+		"id": 16,
+		"name": "Meghalaya",
+		"type": "State",
+		"neighbors": ["Assam", "Bangladesh"]
+	  },
+	  {
+		"id": 17,
+		"name": "Mizoram",
+		"type": "State",
+		"neighbors": ["Tripura", "Assam", "Manipur", "Myanmar", "Bangladesh"]
+	  },
+	  {
+		"id": 18,
+		"name": "Nagaland",
+		"type": "State",
+		"neighbors": ["Arunachal Pradesh", "Assam", "Manipur", "Myanmar"]
+	  },
+	  {
+		"id": 19,
+		"name": "Odisha",
+		"type": "State",
+		"neighbors": ["Jharkhand", "West Bengal", "Chhattisgarh", "Andhra Pradesh", "Telangana"]
+	  },
+	  {
+		"id": 20,
+		"name": "Punjab",
+		"type": "State",
+		"neighbors": ["Jammu and Kashmir", "Himachal Pradesh", "Haryana", "Rajasthan", "Pakistan"]
+	  },
+	  {
+		"id": 21,
+		"name": "Rajasthan",
+		"type": "State",
+		"neighbors": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh", "Gujarat"]
+	  },
+	  {
+		"id": 22,
+		"name": "Sikkim",
+		"type": "State",
+		"neighbors": ["West Bengal", "China", "Nepal", "Bhutan"]
+	  },
+	  {
+		"id": 23,
+		"name": "Tamil Nadu",
+		"type": "State",
+		"neighbors": ["Kerala", "Karnataka", "Andhra Pradesh", "Puducherry", "Bay of Bengal"]
+	  },
+	  {
+		"id": 24,
+		"name": "Telangana",
+		"type": "State",
+		"neighbors": ["Maharashtra", "Chhattisgarh", "Karnataka", "Andhra Pradesh", "Odisha"]
+	  },
+	  {
+		"id": 25,
+		"name": "Tripura",
+		"type": "State",
+		"neighbors": ["Assam", "Mizoram", "Bangladesh"]
+	  },
+	  {
+		"id": 26,
+		"name": "Uttar Pradesh",
+		"type": "State",
+		"neighbors": ["Uttarakhand", "Himachal Pradesh", "Haryana", "Rajasthan", "Madhya Pradesh"]
+	  },
+	  {
+		"id": 27,
+		"name": "Uttarakhand",
+		"type": "State",
+		"neighbors": ["Himachal Pradesh", "Haryana", "Uttar Pradesh", "Nepal", "China"]
+	  },
+	  {
+		"id": 28,
+		"name": "West Bengal",
+		"type": "State",
+		"neighbors": ["Sikkim", "Assam", "Bihar", "Jharkhand", "Odisha"]
+	  },
+	  {
+		"id": 29,
+		"name": "Andaman and Nicobar Islands",
+		"type": "Union Territory",
+		"neighbors": ["Bay of Bengal", "Myanmar", "Indonesia", "Thailand"]
+	  },
+	  {
+		"id": 30,
+		"name": "Chandigarh",
+		"type": "Union Territory",
+		"neighbors": ["Punjab", "Haryana"]
+	  },
+	  {
+		"id": 31,
+		"name": "Dadra and Nagar Haveli and Daman and Diu",
+		"type": "Union Territory",
+		"neighbors": ["Gujarat", "Maharashtra", "Arabian Sea"]
+	  },
+	  {
+		"id": 32,
+		"name": "Delhi",
+		"type": "Union Territory",
+		"neighbors": ["Haryana", "Uttar Pradesh"]
+	  },
+	  {
+		"id": 33,
+		"name": "Jammu and Kashmir",
+		"type": "Union Territory",
+		"neighbors": ["Himachal Pradesh", "Punjab", "Ladakh", "Pakistan", "China"]
+	  },
+	  {
+		"id": 34,
+		"name": "Ladakh",
+		"type": "Union Territory",
+		"neighbors": ["Jammu and Kashmir", "Himachal Pradesh", "China", "Pakistan"]
+	  },
+	  {
+		"id": 35,
+		"name": "Lakshadweep",
+		"type": "Union Territory",
+		"neighbors": ["Arabian Sea", "Kerala"]
+	  },
+	  {
+		"id": 36,
+		"name": "Puducherry",
+		"type": "Union Territory",
+		"neighbors": ["Tamil Nadu", "Andhra Pradesh", "Kerala", "Bay of Bengal"]
+	  }
+	]
+  }

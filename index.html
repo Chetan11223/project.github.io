@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian States Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🇮🇳 Indian States Information Chatbot</h1>
+            <p>Discover the rich culture, crafts, and cuisine of Indian states</p>
+        </header>
+
+        <div class="mode-selector">
+            <label>Response Mode:</label>
+            <button id="factual-btn" class="mode-btn active">Factual</button>
+            <button id="conversational-btn" class="mode-btn">Conversational</button>
+        </div>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="bot-message">
+                    <p>Hello! I'm here to help you learn about Indian states. Try asking about Maharashtra, Kerala, Rajasthan, West Bengal, or Punjab!</p>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Type a state name..." autocomplete="off">
+                <button id="send-btn">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

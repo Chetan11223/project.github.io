@@ -1,0 +1,580 @@
+{
+	"data": [
+		{
+			"state_id": 1,
+			"state_name": "Andhra Pradesh",
+			"type": "State",
+			"neighbors": ["Telangana", "Odisha", "Karnataka", "Tamil Nadu", "Chhattisgarh"],
+			"info": {
+				"1": "Andhra Pradesh has the longest coastline in India (974 km). Tirupati temple receives more visitors than Vatican and Mecca combined. The state is home to the world's largest banyan tree in Kadiri.",
+				"2": "Major festivals include Ugadi (Telugu New Year), Sankranti, Dasara, and Brahmotsavam at Tirupati. The Deccan Festival showcases arts and culture. Lumbini Festival celebrates Buddhist heritage.",
+				"3": "Famous for Kalamkari (hand-painted fabric art), Budithi Brassware, Etikoppaka wooden toys, Kondapalli toys, and Nirmal paintings. These traditional crafts are centuries old.",
+				"4": "Kuchipudi is the classical dance form originating from Krishna district. Other folk dances include Dappu, Tappeta Gullu, Veeranatyam, and Butta Bommalu (shadow puppetry dance).",
+				"5": "Renowned for spicy cuisine including Hyderabadi Biryani, Gongura Pachadi, Pulihora, Pesarattu, Gutti Vankaya, Boti Curry, and Pootharekulu sweet. Famous for pickles and chutneys.",
+				"6": "Women wear Pattu sarees (silk sarees) and Langa Voni. Men traditionally wear Pancha (dhoti) and Jubba. Gadwal and Pochampally sarees are world-famous handloom products.",
+				"7": "Famous for Tirupati Balaji Temple, IT industry in Visakhapatnam, Araku Valley coffee, Buddhist sites at Amaravati, beaches, and being India's largest rice producer.",
+				"8": "Telugu is the official and primary language. English and Urdu are also widely spoken. Telugu is one of the classical languages of India with rich literary heritage."
+			}
+		},
+		{
+			"state_id": 2,
+			"state_name": "Arunachal Pradesh",
+			"type": "State",
+			"neighbors": ["Assam", "Nagaland", "China", "Myanmar", "Bhutan"],
+			"info": {
+				"1": "Called 'Land of Rising Sun' as sunrise happens first here in India. Home to over 26 major tribes and 100 sub-tribes. Has more than 500 species of orchids.",
+				"2": "Losar (Tibetan New Year), Mopin, Solung, Dree, Si-Donyi, and Reh festivals are celebrated. Each tribe has unique festivals celebrating harvest, nature, and ancestors.",
+				"3": "Famous for Thangka paintings, wood carving, bamboo and cane craft, carpet weaving, and traditional masks. Monpa tribe creates beautiful Buddhist art and scroll paintings.",
+				"4": "Folk dances include Bardo Chham (masked dance), Aji Lamu, Pasi Kongki, Ponung, and Popir dance. Most dances are performed during festivals and rituals.",
+				"5": "Cuisine includes Thukpa, Momos, Apong (rice beer), Pika Pila, bamboo shoot dishes, Lukter, Ngatok, and various meat preparations. Food is simple and organic.",
+				"6": "Traditional attire includes colorful woven jackets, skirts with intricate designs. Sherdukpen women wear Chupa. Men wear tunics and wraparound garments called Tongpen.",
+				"7": "Famous for Tawang Monastery (largest in India), pristine natural beauty, biodiversity, tribal culture, Buddhist heritage, adventure tourism, and strategic border location.",
+				"8": "No single dominant language - major languages include Nyishi, Adi, Galo, Apatani, and English. Hindi serves as lingua franca. Each tribe has distinct language."
+			}
+		},
+		{
+			"state_id": 3,
+			"state_name": "Assam",
+			"type": "State",
+			"neighbors": ["Arunachal Pradesh", "Nagaland", "Manipur", "Mizoram", "Meghalaya"],
+			"info": {
+				"1": "Produces more than half of India's tea. Home to one-horned rhinoceros and Majuli, world's largest river island. Has Asia's first oil refinery in Digboi.",
+				"2": "Bihu is the main festival celebrated three times: Rongali (spring), Kongali (autumn), and Bhogali (harvest). Ambubachi Mela at Kamakhya Temple attracts millions of devotees.",
+				"3": "Renowned for Bell metal craft, bamboo and cane work, pottery, mask making, and Assamese silk (Muga, Pat, Eri). Traditional crafts passed through generations.",
+				"4": "Bihu dance is the most popular folk dance. Other dances include Sattriya (classical), Bagurumba, Jhumur, Bhortal, and Ojapali. Performed during festivals and celebrations.",
+				"5": "Cuisine features Masor Tenga (sour fish curry), Khar, Pitha, Duck curry, Aloo Pitika, Tenga, and Xaak Aru Bhaji. Rice and fish are dietary staples.",
+				"6": "Women wear Mekhela Chador (two-piece draped garment) with Riha. Men wear Dhoti and Gamosa (towel). Traditional jewelry includes Gaam Kharu and Joonbiri.",
+				"7": "Famous for Assam tea, Kaziranga National Park, Kamakhya Temple, silk production, Brahmaputra River, and rich cultural heritage. Known as 'Gateway to Northeast India'.",
+				"8": "Assamese is the official language. Bengali, Bodo, Hindi, and various tribal languages are also spoken. Assamese literature has a rich 600-year history."
+			}
+		},
+		{
+			"state_id": 4,
+			"state_name": "Bihar",
+			"type": "State",
+			"neighbors": ["Uttar Pradesh", "Jharkhand", "West Bengal", "Nepal", "Madhya Pradesh"],
+			"info": {
+				"1": "Birthplace of Buddhism and Jainism. Home to Nalanda University, world's first residential university. Buddha attained enlightenment in Bodh Gaya located here.",
+				"2": "Chhath Puja (sun worship) is the most important festival. Others include Sonepur Mela (Asia's largest cattle fair), Rajgir Mahotsav, Pitrapaksha Mela, and Sama-Chakeva.",
+				"3": "Famous for Madhubani paintings (Mithila art), Manjusha art, Sikki grass craft, stone carving at Gaya, and Bhagalpur silk. Traditional art forms are UNESCO recognized.",
+				"4": "Folk dances include Jat-Jatin, Jhijhiya, Bidesia, Jharni, Domkach, and Karma. These dances depict rural life, mythology, and social themes through movements.",
+				"5": "Bihari cuisine includes Litti Chokha, Sattu preparations, Champaran mutton, Khaja, Thekua, Chana Ghugni, and Dal Puri. Simple yet flavorful with minimal spices.",
+				"6": "Women wear sarees in traditional Seedha Aanchal style. Men wear Dhoti-Kurta. During festivals, women adorn themselves with traditional jewelry and colorful sarees.",
+				"7": "Famous for Buddhist circuit, ancient universities, literacy heritage, Bodh Gaya, Nalanda ruins, political leaders, and being the cradle of ancient Indian civilization.",
+				"8": "Hindi is the official language. Maithili, Bhojpuri, and Magahi are widely spoken regional languages. Urdu is also spoken by significant population."
+			}
+		},
+		{
+			"state_id": 5,
+			"state_name": "Chhattisgarh",
+			"type": "State",
+			"neighbors": ["Madhya Pradesh", "Maharashtra", "Telangana", "Andhra Pradesh", "Odisha"],
+			"info": {
+				"1": "Called 'Rice Bowl of India' producing diverse rice varieties. Has 44% tribal population with unique cultures. Chitrakote Falls is called 'Niagara of India'.",
+				"2": "Major festivals include Bastar Dussehra (75-day long festival), Hareli, Pola, Teej, Madai Festival, and Goncha. Tribal festivals celebrate nature and harvest.",
+				"3": "Known for Dhokra metal craft, Bastar wooden craft, Terracotta work, Bell metal items, Bamboo craft, and tribal paintings. Crafts reflect tribal lifestyle.",
+				"4": "Folk dances include Panthi, Raut Nacha, Karma, Saila, Damkach, and Gendi. Performed during festivals, these dances showcase tribal traditions and agricultural themes.",
+				"5": "Cuisine includes Chila, Fara, Petha, Aamat, Bafauri, Kusli, Muthiya, and Bore Baasi. Food is simple with minimal oil, emphasizing natural flavors.",
+				"6": "Tribal women wear Lugda (traditional saree) and Polkha. Men wear Dhoti with Bandi. Traditional attire features vibrant colors and mirror work.",
+				"7": "Famous for tribal culture, waterfalls, dense forests, Bastar art, coal and mineral resources, ancient temples, and eco-tourism. Rich in natural beauty.",
+				"8": "Chhattisgarhi (Hindi dialect) is the main language. Halbi, Gondi, and other tribal languages are spoken. Hindi and English are also used."
+			}
+		},
+		{
+			"state_id": 6,
+			"state_name": "Goa",
+			"type": "State",
+			"neighbors": ["Maharashtra", "Karnataka", "Arabian Sea"],
+			"info": {
+				"1": "India's smallest state by area. Only state with more tourists than its population. Has 450-year Portuguese rule influence visible in architecture and culture.",
+				"2": "Major festivals include Carnival (pre-Lent celebration), Shigmo (spring festival), Sao Joao (feast of St. John), Bonderam, and Christmas with unique Goan traditions.",
+				"3": "Known for Azulejo tiles, shell craft, terracotta pottery, papier-mâché, bamboo craft, and brass work. Portuguese-influenced art forms are distinctive.",
+				"4": "Traditional dances include Fugdi, Dhalo, Dekhni, Mando, Kunbi, and Goff. These dances blend Portuguese and Indian influences, performed during festivals.",
+				"5": "Unique cuisine includes Fish Curry Rice, Vindaloo, Xacuti, Sorpotel, Bebinca, Prawn Balchao, Ros Omelette, and Feni. Blend of Portuguese-Indian flavors.",
+				"6": "Traditional attire includes Pano Bhaju (nine-yard saree) for women. Men wear Kashti with shirt. Western influence is prominent in daily wear.",
+				"7": "Famous for beaches, Portuguese architecture, churches, nightlife, water sports, seafood, casinos, and laid-back lifestyle. Premier tourist destination in India.",
+				"8": "Konkani is the official language. Marathi, Hindi, English, and Portuguese (limited) are also spoken. Unique Konkani dialects exist across regions."
+			}
+		},
+		{
+			"state_id": 7,
+			"state_name": "Gujarat",
+			"type": "State",
+			"neighbors": ["Rajasthan", "Madhya Pradesh", "Maharashtra", "Dadra and Nagar Haveli and Daman and Diu", "Pakistan"],
+			"info": {
+				"1": "Home to Asiatic lions (only place outside Africa). Birthplace of Mahatma Gandhi and Sardar Patel. Rann of Kutch is world's largest salt desert.",
+				"2": "Navratri (nine nights of dance) is the biggest festival. Others include Uttarayan (kite festival), Janmashtami, Rath Yatra, and Rann Utsav showcasing culture.",
+				"3": "Famous for Bandhani tie-dye, Patola silk, Ajrakh block printing, mirror work embroidery, Rogan art, and wood carving. Handicrafts are world-renowned.",
+				"4": "Garba and Dandiya Raas are iconic folk dances. Others include Tippani, Padhar, Bhavai, and Garbi. Performed energetically during Navratri and weddings.",
+				"5": "Predominantly vegetarian cuisine includes Dhokla, Khandvi, Thepla, Undhiyu, Fafda-Jalebi, Handvo, and Gujarati Thali with sweet-savory balance. Street food is vibrant.",
+				"6": "Women wear Chaniya Choli during Navratri and traditional sarees. Men wear Kediyu and Dhoti. Bandhani and embroidered fabrics are preferred.",
+				"7": "Famous for entrepreneurship, textiles, diamond industry, Gir lions, architectural marvels like Somnath Temple, and being Gandhi's birthplace. Industrial powerhouse.",
+				"8": "Gujarati is the official language. Hindi and English are widely understood. Each region has distinct Gujarati dialects with unique characteristics."
+			}
+		},
+		{
+			"state_id": 8,
+			"state_name": "Haryana",
+			"type": "State",
+			"neighbors": ["Punjab", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh", "Rajasthan"],
+			"info": {
+				"1": "Surrounds national capital Delhi from three sides. Highest per capita income among Indian states. Produces majority of India's sports champions especially wrestlers.",
+				"2": "Major festivals include Teej, Gugga Naumi, Holi, Baisakhi, Lohri, and Surajkund Crafts Mela. Kurukshetra hosts International Gita Jayanti celebrations annually.",
+				"3": "Known for Phulkari embroidery, pottery, handloom weaving, basketry, and durrie making. Traditional crafts reflect rural agricultural lifestyle and traditions.",
+				"4": "Folk dances include Ghoomar, Khoria, Dhamal, Loor, Jhumar, and Phag. Dances celebrate harvests, seasons, and are performed during weddings and festivals.",
+				"5": "Rustic cuisine includes Bajra Khichdi, Besan Masala Roti, Kadhi Pakora, Singri ki Sabzi, Churma, Methi Gajar, and Bathua Raita. Dairy products are prominent.",
+				"6": "Women wear traditional Ghagra, Kurti with Odhni and Phulkari dupattas. Men wear Dhoti-Kurta or Pagdi. Modern attire is common in urban areas.",
+				"7": "Famous for being Mahabharata land (Kurukshetra), agricultural productivity, sports champions, automobile manufacturing hub, and proximity to Delhi NCR. Green Revolution state.",
+				"8": "Hindi is the official language. Haryanvi (Hindi dialect) is widely spoken. Punjabi is also common. English is used in education and business."
+			}
+		},
+		{
+			"state_id": 9,
+			"state_name": "Himachal Pradesh",
+			"type": "State",
+			"neighbors": ["Jammu and Kashmir", "Ladakh", "Punjab", "Haryana", "Uttarakhand"],
+			"info": {
+				"1": "Has over 32,000 km of roads for just 68 lakh population. Hydroelectric power meets 100% electricity needs. 'Deva Bhoomi' means Land of Gods.",
+				"2": "Major festivals include Kullu Dussehra, Shimla Summer Festival, Losar, Lavi Fair, Halda Festival, and Minjar Fair. Each region celebrates unique local festivals.",
+				"3": "Famous for Kullu shawls, Chamba Rumals, Kangra miniature paintings, wood carving, silver jewelry, and pottery. Traditional handicrafts reflect mountain culture.",
+				"4": "Folk dances include Nati (UNESCO intangible heritage), Kinnauri, Namagen, Chham, Dangi, and Kayang. Performed during festivals and community celebrations.",
+				"5": "Cuisine includes Dham, Siddu, Madra, Babru, Aktori, Patande, Chha Gosht, and Mittha. Influenced by Tibetan and Punjabi flavors with wheat and rice staples.",
+				"6": "Traditional attire includes Pashimina shawls, colorful caps, and woolen garments. Women wear Pattu with silver ornaments. Men wear churidar-kurta or suits.",
+				"7": "Famous for hill stations like Shimla, Manali, adventure tourism, apple orchards, colonial architecture, Buddhist monasteries, and scenic Himalayan landscapes.",
+				"8": "Hindi is official language. Pahari dialects including Kangri, Mandeali, Kullu, and Kinnauri are spoken. Punjabi and English are also used."
+			}
+		},
+		{
+			"state_id": 10,
+			"state_name": "Jharkhand",
+			"type": "State",
+			"neighbors": ["Bihar", "Uttar Pradesh", "Chhattisgarh", "Odisha", "West Bengal"],
+			"info": {
+				"1": "Called 'Land of Forests' with 29% forest cover. Has 40% of India's mineral wealth including coal, iron ore, and mica. Home to 32 tribal communities.",
+				"2": "Major festivals include Sarhul (spring festival), Karma, Tusu Parab, Sohrai, Jani-Shikar, and Karam. Tribal festivals celebrate nature and agricultural cycles.",
+				"3": "Famous for Paitkar paintings, Dokra metal craft, Sohrai-Kohbar art, tribal jewelry, bamboo craft, and stone carving. Art reflects tribal traditions.",
+				"4": "Folk dances include Jhumar, Paika, Chhau, Mundari, Santhal, Karma, and Jadur. These dances showcase tribal heritage and are performed during festivals.",
+				"5": "Cuisine includes Dhuska, Litti Chokha, Rugra, Bamboo shoot curry, Handia (rice beer), Pitha, and various tribal dishes. Simple preparations with local ingredients.",
+				"6": "Tribal women wear Parhan-Panchi sarees with silver jewelry. Men wear Dhoti-Kurta. Each tribe has distinctive traditional attire and ornaments.",
+				"7": "Famous for mineral resources, waterfalls, wildlife sanctuaries, tribal culture, Birsa Munda's legacy, industrial growth, and natural beauty. Resource-rich state.",
+				"8": "Hindi is official language. Tribal languages like Santali, Mundari, Ho, Kurukh are spoken. Magahi and Nagpuri are regional languages."
+			}
+		},
+		{
+			"state_id": 11,
+			"state_name": "Karnataka",
+			"type": "State",
+			"neighbors": ["Goa", "Maharashtra", "Telangana", "Andhra Pradesh", "Tamil Nadu"],
+			"info": {
+				"1": "Bangalore is called Silicon Valley of India with most IT companies. Has 27 wildlife sanctuaries and 5 national parks. Jog Falls is India's second-highest waterfall.",
+				"2": "Major festivals include Dasara (Mysuru), Ugadi, Karaga, Hampi Utsav, Pattadakal Dance Festival, and Makara Sankranti. Each region has unique celebrations.",
+				"3": "Famous for Mysore silk, Channapatna toys, sandalwood carving, Bidriware, Ilkal sarees, Kasuti embroidery, and stone sculpture. Rich artistic heritage.",
+				"4": "Yakshagana is the traditional dance-drama. Other forms include Dollu Kunitha, Veeragase, Kamsale, Bharatanatyam, and Bhootha Kola. Classical and folk traditions coexist.",
+				"5": "Diverse cuisine includes Bisi Bele Bath, Masala Dosa, Mysore Pak, Ragi Mudde, Akki Roti, Mangalorean seafood, Dharwad Peda, and Udupi dishes.",
+				"6": "Women wear Ilkal or Mysore silk sarees. Traditional attire includes Kasuti-embroidered clothes. Men wear Panche-Jubba or modern clothes. Maharaja-style turban is ceremonial.",
+				"7": "Famous for IT industry, coffee plantations, historic temples, Hampi ruins, Mysore Palace, gardens, and being education hub. Cultural and technological leader.",
+				"8": "Kannada is the official language. Tulu, Konkani, Kodava, and Beary are regional languages. English is widely used in Bangalore."
+			}
+		},
+		{
+			"state_id": 12,
+			"state_name": "Kerala",
+			"type": "State",
+			"neighbors": ["Tamil Nadu", "Karnataka", "Arabian Sea", "Lakshadweep"],
+			"info": {
+				"1": "Called 'God's Own Country' with 100% literacy rate. Has 44 rivers and network of lagoons. First state to achieve total primary education.",
+				"2": "Onam (harvest festival) is the main celebration. Others include Vishu, Thrissur Pooram, Theyyam, Nehru Trophy Boat Race, and temple festivals throughout year.",
+				"3": "Famous for Kathakali masks, mural paintings, bell metal lamps, coir products, Aranmula Kannadi (metal mirror), and Nettoor jewelry. Unique art traditions.",
+				"4": "Kathakali (classical dance-drama), Mohiniyattam, Theyyam, Kalaripayattu, Thiruvathirakali, and Oppana are traditional performances. Rich performing arts heritage.",
+				"5": "Cuisine includes Kerala Sadya, Appam-Stew, Puttu-Kadala, Fish Moilee, Prawn Curry, Banana Chips, Payasam, and Malabar Biryani. Coconut-based with seafood.",
+				"6": "Women wear white Mundu with gold border (Kasavu) and blouse. Men wear Mundu. Traditional jewelry includes temple gold ornaments.",
+				"7": "Famous for backwaters, houseboats, Ayurveda, spices, beaches, tea plantations, high literacy, and tourism. Known for quality of life.",
+				"8": "Malayalam is the official language. English is widely spoken. Tamil is used in border areas. Malayalam has rich literary tradition."
+			}
+		},
+		{
+			"state_id": 13,
+			"state_name": "Madhya Pradesh",
+			"type": "State",
+			"neighbors": ["Uttar Pradesh", "Chhattisgarh", "Maharashtra", "Gujarat", "Rajasthan"],
+			"info": {
+				"1": "Called 'Heart of India' due to central location. Has largest forest cover in India. Home to 10 national parks including Kanha and Bandhavgarh.",
+				"2": "Major festivals include Khajuraho Dance Festival, Lokrang, Tansen Music Festival, Mahashivratri at Ujjain, and Dussehra. Cultural festivals showcase heritage.",
+				"3": "Famous for Chanderi silk, Maheshwari sarees, Gond paintings, Bagh prints, Dhokra craft, terracotta work, and bamboo craft. Traditional art forms thrive.",
+				"4": "Folk dances include Tertali, Matki, Phulpati, Grida, Saila, and Jawara. Each dance form represents different tribal and regional communities.",
+				"5": "Cuisine includes Poha-Jalebi, Bhutte ka Kees, Dal Bafla, Mawa-Bati, Palak Puri, Chakki ki Shaak, and street food specialties. Diverse regional flavors.",
+				"6": "Women wear Lehenga-Choli or sarees. Traditional Chanderi and Maheshwari sarees are popular. Men wear Dhoti-Kurta. Tribal communities have unique attire.",
+				"7": "Famous for Khajuraho temples, tiger reserves, Buddhist monuments at Sanchi, diamond mines, tribal culture, and historical monuments. Heritage-rich state.",
+				"8": "Hindi is the official language. Bundeli, Malvi, Nimadi, and Bagheli are regional dialects. Tribal languages are also spoken."
+			}
+		},
+		{
+			"state_id": 14,
+			"state_name": "Maharashtra",
+			"type": "State",
+			"neighbors": ["Gujarat", "Madhya Pradesh", "Chhattisgarh", "Telangana", "Karnataka"],
+			"info": {
+				"1": "Financial capital Mumbai hosts Bollywood film industry. Highest GDP among Indian states. Maratha warrior king Shivaji established empire from here.",
+				"2": "Major festivals include Ganesh Chaturthi, Gudi Padwa, Dahi Handi, Navratri, Makar Sankranti, and Ellora-Ajanta festivals. Celebrated with grandeur statewide.",
+				"3": "Famous for Warli paintings, Paithani sarees, Kolhapuri chappals, Bidriware, terracotta craft, silver jewelry, and traditional toys. Rich craft traditions.",
+				"4": "Lavani is the most popular folk dance. Others include Tamasha, Povadas, Koli, Dhangari Gaja, and Dindi. Classical and folk traditions flourish.",
+				"5": "Diverse cuisine includes Vada Pav, Misal Pav, Puran Poli, Pav Bhaji, Modak, Bhakri, Thalipeeth, and Kolhapuri dishes. Vibrant street food culture.",
+				"6": "Women wear traditional Nauvari (nine-yard) saree or Paithani sarees. Men wear Dhoti-Kurta with Pheta (turban). Modern attire dominates urban areas.",
+				"7": "Famous for Mumbai (financial hub), Bollywood, historical forts, Ajanta-Ellora caves, beaches, industrial development, and cultural diversity. Economic powerhouse.",
+				"8": "Marathi is the official language. Hindi, English, Konkani, and regional dialects are spoken. Mumbai has multilingual cosmopolitan population."
+			}
+		},
+		{
+			"state_id": 15,
+			"state_name": "Manipur",
+			"type": "State",
+			"neighbors": ["Nagaland", "Assam", "Mizoram", "Myanmar"],
+			"info": {
+				"1": "Called 'Jewel of India' and birthplace of modern polo. Loktak Lake has world's only floating national park. Home to rare Sangai deer.",
+				"2": "Major festivals include Yaoshang (Holi), Lai Haraoba, Chavang Kut, Ningol Chakouba, Kang, and Heikru Hidongba. Festivals blend indigenous and Hindu traditions.",
+				"3": "Famous for Manipuri pottery, Kauna reed craft, handloom textiles, bamboo and cane work, dolls, and jewelry. Traditional crafts reflect tribal culture.",
+				"4": "Manipuri (classical dance), Pung Cholom (drum dance), Thang Ta (martial art dance), Nupa Pala, and Lai Haraoba are performed. UNESCO recognized dance tradition.",
+				"5": "Cuisine includes Eromba, Chamthong, Singju, Nga Thongba, Chak-hao Kheer, Paknam, and Iromba. Fermented ingredients and herbs create unique flavors.",
+				"6": "Women wear Phanek (wraparound) with Innaphi. Traditional attire includes colorful textiles and silver jewelry. Men wear white Dhoti with colorful shawls.",
+				"7": "Famous for classical dance, Loktak Lake, handloom products, polo, natural beauty, and women's market Ima Keithel (only women-run market).",
+				"8": "Meiteilon (Manipuri) is official language. English is widely used. Tribal languages include Tangkhul, Paite, and Thadou. Multiple languages coexist."
+			}
+		},
+		{
+			"state_id": 16,
+			"state_name": "Meghalaya",
+			"type": "State",
+			"neighbors": ["Assam", "Bangladesh"],
+			"info": {
+				"1": "Wettest place on Earth (Cherrapunji/Mawsynram). Has living root bridges (bio-engineered structures). Matrilineal society where women inherit property.",
+				"2": "Major festivals include Shad Suk Mynsiem, Wangala (100 drums festival), Nongkrem Dance, Behdienkhlam, and Laho Dance. Tribal festivals celebrate harvests.",
+				"3": "Famous for bamboo and cane craft, wood carving, weaving, pottery, and traditional musical instruments. Handicrafts reflect tribal lifestyle and traditions.",
+				"4": "Traditional dances include Nongkrem Dance, Ka Shad Suk Mynsiem, Laho, Wangala, and Shad Nongkrem. Performed during religious ceremonies and festivals.",
+				"5": "Cuisine includes Jadoh, Dohneiiong, Tungrymbai, Nakham Bitchi, Pukhlein, and rice preparations. Fermented foods and pork are staples. Minimal spices used.",
+				"6": "Khasi women wear Jainsem (traditional dress) with crown. Garo women wear Dakmanda and Eking. Traditional jewelry includes silver and beaded ornaments.",
+				"7": "Famous for living root bridges, caves, waterfalls, matrilineal culture, cleanest village Mawlynnong, music culture, and natural beauty. Scotland of East.",
+				"8": "English is official language. Khasi, Garo, and Jaintia are tribal languages. Each tribe maintains distinct linguistic and cultural identity."
+			}
+		},
+		{
+			"state_id": 17,
+			"state_name": "Mizoram",
+			"type": "State",
+			"neighbors": ["Tripura", "Assam", "Manipur", "Myanmar", "Bangladesh"],
+			"info": {
+				"1": "Second most literate state in India. Predominantly Christian population (87%). Has highest forest cover among northeastern states with bamboo forests.",
+				"2": "Major festivals include Chapchar Kut (spring festival), Mim Kut (maize harvest), Pawl Kut, Thalfavang Kut, and Christmas celebrated uniquely.",
+				"3": "Famous for bamboo and cane products, handloom textiles, Puan (traditional cloth), wood carving, and traditional musical instruments like drums.",
+				"4": "Traditional dances include Cheraw (bamboo dance), Khuallam, Chailam, Sarlamkai, and Chai. Performed during festivals showcasing Mizo cultural heritage.",
+				"5": "Cuisine includes Bai, Vawksa Rep (smoked pork), Sawhchiar, Misa Mach Poora, Zu (rice beer), and Koat Pitha. Simple preparations with minimal oil.",
+				"6": "Traditional Puan (cloth) with intricate patterns worn by women. Men wear traditional tunics. Modern western-style clothing is common. Each clan has unique Puan design.",
+				"7": "Famous for bamboo forests, scenic beauty, Cheraw dance, high literacy rate, peaceful society, and tourism. Known for cleanliness and natural landscapes.",
+				"8": "Mizo (Lushai) is official language. English widely used in education and administration. Hindi understood in urban areas. Mizo has distinct dialects."
+			}
+		},
+		{
+			"state_id": 18,
+			"state_name": "Nagaland",
+			"type": "State",
+			"neighbors": ["Arunachal Pradesh", "Assam", "Manipur", "Myanmar"],
+			"info": {
+				"1": "Called 'Land of Festivals' with each tribe celebrating unique festivals. Has 16 major tribes with distinct languages. Hornbill Festival showcases all tribal cultures.",
+				"2": "Hornbill Festival (December) is main cultural event. Others include Moatsu, Sekrenyi, Aoling, Tuluni, and Tokhu Emong. Each tribe has harvest festivals.",
+				"3": "Famous for wood carving, bamboo work, pottery, weaving, beadwork, cane and basketry. Traditional weapons and warrior attire are also crafted.",
+				"4": "Each tribe has unique dances: Zeliang, Naga war dance, Chang Lo, Khiamniungan, and folk dances. Performed during festivals wearing traditional warrior attire.",
+				"5": "Naga cuisine includes smoked meat, Axone (fermented soybean), bamboo shoot dishes, Raja Mirchi (ghost pepper), pork preparations. Extremely spicy food.",
+				"6": "Traditional shawls indicate tribal identity and social status. Warriors wear headgear with feathers and hornbill beaks. Colorful beaded jewelry is worn.",
+				"7": "Famous for tribal culture, Hornbill Festival, handicrafts, warrior heritage, biodiversity, and unique traditions. Known for vibrant festivals and headhunter history.",
+				"8": "English is official language. 16 tribal languages exist with distinct dialects. Nagamese (Creole language) serves as lingua franca. Each tribe preserves language."
+			}
+		},
+		{
+			"state_id": 19,
+			"state_name": "Odisha",
+			"type": "State",
+			"neighbors": ["Jharkhand", "West Bengal", "Chhattisgarh", "Andhra Pradesh", "Telangana"],
+			"info": {
+				"1": "Home to Jagannath Temple in Puri. Has 62 tribal communities. Chilika Lake is Asia's largest brackish water lagoon. Odissi is one of classical dances.",
+				"2": "Rath Yatra (Jagannath's chariot festival) attracts millions. Others include Durga Puja, Raja Parba, Nuakhai, Konark Dance Festival, and tribal festivals.",
+				"3": "Famous for Pattachitra paintings, silver filigree of Cuttack, appliqué work, stone carving, sand art, tribal crafts, and palm leaf engravings.",
+				"4": "Odissi is the classical dance form. Folk dances include Sambalpuri, Ghumura, Dalkhai, Chhau, Danda Nacha, and Gotipua. Rich dance traditions.",
+				"5": "Cuisine includes Dalma, Pakhala Bhata, Chhena Poda, Machha Besara, Rasagola, Poda Pitha, and Dahi Vada-Aloo Dum. Temple food (Mahaprasad) is sacred.",
+				"6": "Women wear Sambalpuri or Bomkai sarees, traditional Ikat textiles. Men wear Dhoti-Kurta. Silver jewelry is popular. Traditional attire worn during festivals.",
+				"7": "Famous for Jagannath Temple, Konark Sun Temple, Odissi dance, tribal culture, handicrafts, beaches, and classical architecture. Rich spiritual heritage.",
+				"8": "Odia is official language. Sambalpuri, Baleswari, and tribal languages spoken. English used in education. Odia has ancient literary tradition."
+			}
+		},
+		{
+			"state_id": 20,
+			"state_name": "Punjab",
+			"type": "State",
+			"neighbors": ["Jammu and Kashmir", "Himachal Pradesh", "Haryana", "Rajasthan", "Pakistan"],
+			"info": {
+				"1": "Called 'Land of Five Rivers' and 'Granary of India'. Golden Temple in Amritsar is holiest Sikh shrine. Produces 20% of India's wheat.",
+				"2": "Baisakhi (harvest festival), Lohri, Diwali, Hola Mohalla, Guru Nanak Jayanti, and Maghi are major festivals. Celebrated with dance, music, and feasts.",
+				"3": "Famous for Phulkari embroidery, Punjabi juttis (footwear), woodwork, pottery, basketry, and Patiala peg glassware. Traditional crafts are vibrant.",
+				"4": "Bhangra (men) and Giddha (women) are iconic folk dances. Others include Jhumar, Luddi, Sammi, and Kikli. Energetic performances with dhol beats.",
+				"5": "Rich cuisine includes Makki di Roti-Sarson da Saag, Chole Bhature, Butter Chicken, Amritsari Kulcha, Lassi, and Pinni. Famous for dairy products.",
+				"6": "Men wear Kurta-Pajama with colorful turban (Pagri). Women wear Salwar-Kameez with Phulkari dupattas. Punjabi suit is iconic traditional attire.",
+				"7": "Famous for Golden Temple, agriculture, vibrant culture, Bhangra, food, Punjabi music, hospitality, and historical Sikh heritage. Cultural capital.",
+				"8": "Punjabi is official language written in Gurmukhi script. Hindi and English also used. Punjabi has rich literary and musical tradition."
+			}
+		},
+		{
+			"state_id": 21,
+			"state_name": "Rajasthan",
+			"type": "State",
+			"neighbors": ["Punjab", "Haryana", "Uttar Pradesh", "Madhya Pradesh", "Gujarat"],
+			"info": {
+				"1": "India's largest state by area. Has Thar Desert and magnificent forts and palaces. Jaipur is UNESCO World Heritage city called 'Pink City'.",
+				"2": "Major festivals include Pushkar Fair, Desert Festival, Teej, Gangaur, Kite Festival (Makar Sankranti), and Mewar Festival. Colorful cultural celebrations.",
+				"3": "Famous for block printing, Bandhani tie-dye, miniature paintings, blue pottery, marble craft, jewelry, puppetry, and leather craft. World-renowned handicrafts.",
+				"4": "Folk dances include Ghoomar, Kalbeliya (UNESCO heritage), Kathputli (puppet dance), Chari, Kachhi Ghodi, and Teratali. Vibrant and colorful performances.",
+				"5": "Cuisine includes Dal Baati Churma, Laal Maas, Gatte ki Sabzi, Ker Sangri, Bajre ki Roti, Ghevar, and Mawa Kachori. Rich spicy flavors.",
+				"6": "Women wear colorful Ghagra Choli with Odhni, traditional Bandhani and embroidered fabrics. Men wear Dhoti-Kurta with Pagri (turban). Heavy jewelry worn.",
+				"7": "Famous for forts, palaces, desert safaris, handicrafts, heritage hotels, wildlife sanctuaries, Rajput culture, and tourism. Royal heritage state.",
+				"8": "Hindi and Rajasthani (with dialects like Marwari, Mewari, Dhundhari) are spoken. English used in tourism and education sectors."
+			}
+		},
+		{
+			"state_id": 22,
+			"state_name": "Sikkim",
+			"type": "State",
+			"neighbors": ["West Bengal", "China", "Nepal", "Bhutan"],
+			"info": {
+				"1": "India's least populous and second smallest state. First fully organic state. Has third highest peak Kanchenjunga. Unique Buddhist-Hindu culture blend.",
+				"2": "Major festivals include Losar (Tibetan New Year), Saga Dawa, Bumchu, Dashain, Tihar, and Namsoong. Buddhist and Hindu festivals celebrated harmoniously.",
+				"3": "Famous for Thangka paintings, handmade paper, carpet weaving, bamboo craft, wooden masks, traditional jewelry, and carved wooden items.",
+				"4": "Traditional dances include Maruni, Tamang Selo, Chu Faat, Singhi Chham (snow lion dance), and Yak dance. Buddhist mask dances performed in monasteries.",
+				"5": "Cuisine includes Momos, Thukpa, Phagshapa, Gundruk, Sinki, Sha Phaley, Sael Roti, and Churpi (hardened cheese). Tibetan-Nepali influence prominent.",
+				"6": "Traditional Bakhu (robe) worn by both genders. Women wear colorful striped aprons. Lepcha, Bhutia, and Nepali communities have distinct traditional attire.",
+				"7": "Famous for Kanchenjunga, monasteries, organic farming, adventure tourism, scenic beauty, unique culture, and peaceful environment. Himalayan paradise.",
+				"8": "Nepali, Bhutia, Lepcha, Limbu, and Hindi are official languages. English widely used. Multiple ethnic groups maintain linguistic diversity."
+			}
+		},
+		{
+			"state_id": 23,
+			"state_name": "Tamil Nadu",
+			"type": "State",
+			"neighbors": ["Kerala", "Karnataka", "Andhra Pradesh", "Puducherry", "Bay of Bengal"],
+			"info": {
+				"1": "Has 2,000-year literary tradition in Tamil (classical language). Chennai is automobile manufacturing hub. Hosts grand Dravidian-style temples with towering gopurams.",
+				"2": "Pongal (harvest festival), Thaipusam, Natyanjali Dance Festival, Mahamaham, Karthigai Deepam, and Margazhi music season are major festivals.",
+				"3": "Famous for Tanjore paintings, bronze sculptures, Kanchipuram silk, stone carving, temple jewelry, wood carving, and traditional kolam (rangoli) art.",
+				"4": "Bharatanatyam is the classical dance. Folk dances include Karagattam, Kavadi, Mayil Attam, Oyilattam, and Kummi. Rich classical tradition.",
+				"5": "Diverse cuisine includes Idli-Dosa-Sambhar, Chettinad dishes, Pongal, Biryani, Filter coffee, Murukku, Payasam, and variety of rice preparations.",
+				"6": "Women wear traditional Kanjivaram silk sarees, especially for occasions. Men wear Veshti (dhoti) with Angavastram. Temple jewelry is distinctive.",
+				"7": "Famous for temples, classical arts, IT industry, automobile manufacturing, Marina Beach, Bharatanatyam, film industry, and Carnatic music. Cultural hub.",
+				"8": "Tamil is official language with ancient literature. English widely used. Tamil Nadu strongly preserves Tamil language and culture."
+			}
+		},
+		{
+			"state_id": 24,
+			"state_name": "Telangana",
+			"type": "State",
+			"neighbors": ["Maharashtra", "Chhattisgarh", "Karnataka", "Andhra Pradesh", "Odisha"],
+			"info": {
+				"1": "Youngest state formed in 2014. Hyderabad is IT hub called 'Cyberabad'. Has richest temple Sri Venkateswara. Hosts famous Golconda Fort.",
+				"2": "Bonalu, Bathukamma (floral festival), Sammakka Saralamma Jatara, Ugadi, Dasara, and Ramadan are celebrated. Unique regional festivals.",
+				"3": "Famous for Bidriware, Nirmal paintings, silver filigree, Pochampally Ikat, Gadwal sarees, Pembarthi brass work, and Cheriyal scroll paintings.",
+				"4": "Perini Thandavam is warrior dance. Folk dances include Dappu, Bonalu dance, Bathukamma dance, Lambadi, and Gussadi. Tribal influences strong.",
+				"5": "Famous for Hyderabadi Biryani, Haleem, Mirchi ka Salan, Qubani ka Meetha, Double ka Meetha, Pathar ka Gosht, and Irani Chai.",
+				"6": "Women wear traditional silk sarees like Pochampally, Gadwal, and Uppada. Men wear Pancha-Jubba. Urban areas prefer modern attire.",
+				"7": "Famous for IT industry, Hyderabad, pearls, biryani, historic monuments, Ramoji Film City, pharmaceutical industry, and rapid development.",
+				"8": "Telugu and Urdu are official languages. Hindi and English also used. Hyderabad has multilingual cosmopolitan culture."
+			}
+		},
+		{
+			"state_id": 25,
+			"state_name": "Tripura",
+			"type": "State",
+			"neighbors": ["Assam", "Mizoram", "Bangladesh"],
+			"info": {
+				"1": "Has 19 tribal communities with unique cultures. Palace of Ujjayanta is architectural marvel. Neermahal is only water palace in India.",
+				"2": "Major festivals include Garia Puja, Kharchi Puja (worship of 14 deities), Durga Puja, Ker Puja, Gajan, and Ashokastami celebrated grandly.",
+				"3": "Famous for bamboo and cane craft, handloom textiles, wood carving, brass and bell metal work, tribal jewelry, and traditional musical instruments.",
+				"4": "Traditional dances include Hojagiri (balancing dance), Garia, Lebang, Jhum, Hai-Hak, and Wangala. Tribal dances performed during festivals.",
+				"5": "Cuisine includes Mui Borok dishes, Gudok, Panch Phoron Tarkari, Chakhwi, Bangui rice, fermented fish (Berma), and various bamboo shoot preparations.",
+				"6": "Tribal women wear Rignai (traditional dress) with silver ornaments. Risa and Riha worn by different tribes. Bengali influence in mainstream attire.",
+				"7": "Famous for handloom products, bamboo craft, Ujjayanta Palace, Neermahal, tribal culture, natural beauty, and handicrafts. Scenic northeastern state.",
+				"8": "Bengali and Kokborok (Tripuri) are official languages. Hindi and English also used. Tribal languages include Manipuri and various dialects."
+			}
+		},
+		{
+			"state_id": 26,
+			"state_name": "Uttar Pradesh",
+			"type": "State",
+			"neighbors": ["Uttarakhand", "Himachal Pradesh", "Haryana", "Rajasthan", "Madhya Pradesh"],
+			"info": {
+				"1": "Most populous Indian state. Has three World Heritage Sites: Taj Mahal, Agra Fort, and Fatehpur Sikri. Birthplace of Lord Krishna and Ram.",
+				"2": "Major festivals include Kumbh Mela (largest religious gathering), Diwali in Ayodhya, Ram Leela, Taj Mahotsav, Holi in Mathura-Vrindavan, and Eid.",
+				"3": "Famous for Chikankari embroidery (Lucknow), Brassware, carpet weaving, pottery, zari work, glass bangles, and woodcraft. Rich artistic heritage.",
+				"4": "Folk dances include Kathak (classical), Rasleela, Charkula, Nautanki, Ramlila performances, and Karma. Rich cultural traditions.",
+				"5": "Diverse cuisine includes Awadhi dishes, Kebabs, Biryani, Petha, Chaat, Pani Puri, Mathi, Kalakand, and Balushahi. Each region has specialties.",
+				"6": "Women wear sarees or Salwar-Kameez. Traditional attire varies by region. Men wear Kurta-Pajama or Dhoti-Kurta. Lucknowi Chikan embroidery popular.",
+				"7": "Famous for Taj Mahal, religious sites (Varanasi, Ayodhya, Mathura), historical monuments, handicrafts, and being political heartland of India.",
+				"8": "Hindi is official language. Urdu widely spoken. Awadhi, Bhojpuri, Braj Bhasha are regional dialects. English used in education."
+			}
+		},
+		{
+			"state_id": 27,
+			"state_name": "Uttarakhand",
+			"type": "State",
+			"neighbors": ["Himachal Pradesh", "Haryana", "Uttar Pradesh", "Nepal", "China"],
+			"info": {
+				"1": "Called 'Devbhoomi' (Land of Gods) with numerous pilgrimage sites. Has Char Dham - Yamunotri, Gangotri, Kedarnath, and Badrinath. Yoga birthplace.",
+				"2": "Major festivals include Kumbh Mela (Haridwar), Nanda Devi Raj Jat, Ganga Dussehra, Harela, Phool Dei, and International Yoga Festival.",
+				"3": "Famous for wood carving, Aipan art (ritualistic floor designs), Ringaal craft (bamboo items), woolen products, paintings, and copper utensils.",
+				"4": "Folk dances include Chholiya (sword dance), Barada Nati, Pandav Nritya, Jagars, Hurka Baul, and Langvir Nritya. Mountain cultural expressions.",
+				"5": "Cuisine includes Kafuli, Phaanu, Bhatt ki Churkani, Dubuk, Jhangora Kheer, Singodi, Bal Mithai, and Arsa. Simple mountain food.",
+				"6": "Traditional attire includes Ghagra-Choli with Rangwali pichaura for women. Men wear Kurta-Pajama with topi. Woolen clothes common in mountains.",
+				"7": "Famous for Char Dham pilgrimage, yoga capital Rishikesh, hill stations, adventure sports, Jim Corbett National Park, and Himalayan beauty.",
+				"8": "Hindi is official language. Garhwali and Kumaoni are regional languages. Sanskrit and English also used. Rich folk literature tradition."
+			}
+		},
+		{
+			"state_id": 28,
+			"state_name": "West Bengal",
+			"type": "State",
+			"neighbors": ["Sikkim", "Assam", "Bihar", "Jharkhand", "Odisha"],
+			"info": {
+				"1": "Kolkata was capital of British India. Only state with Himalayan mountains and sea. Three Nobel laureates from here: Tagore, Mother Teresa, Sen.",
+				"2": "Durga Puja is biggest festival celebrated with grandeur. Others include Kali Puja, Pohela Boishakh, Rath Yatra, Dol Jatra, and Christmas.",
+				"3": "Famous for Kalighat paintings, Dokra metal craft, Baluchari sarees, terracotta work, Shola pith craft, Kantha embroidery, and clay Durga idols.",
+				"4": "Classical dances include Rabindra Nritya. Folk dances are Chhau, Baul, Jhumur, Gambhira, and Raibenshe. Rich cultural performing arts.",
+				"5": "Diverse cuisine includes Machher Jhol, Kosha Mangsho, Shorshe Ilish, Mishti Doi, Rosogolla, Sandesh, Luchi-Alur Dom, and street food.",
+				"6": "Women traditionally wear cotton or silk sarees. Tant and Jamdani sarees are iconic. Men wear Kurta-Pajama or Dhoti-Kurta. Tagore-style attire popular.",
+				"7": "Famous for literature, arts, Durga Puja, Kolkata, tea gardens (Darjeeling), Sundarbans, intellectual heritage, and cultural richness. Cultural capital.",
+				"8": "Bengali is official language. Hindi, Urdu, Nepali, and tribal languages spoken. English widely used. Rich literary tradition."
+			}
+		},
+		{
+			"state_id": 29,
+			"state_name": "Andaman and Nicobar Islands",
+			"type": "Union Territory",
+			"neighbors": ["Bay of Bengal", "Myanmar", "Indonesia", "Thailand"],
+			"info": {
+				"1": "India's largest union territory by area. Has 572 islands with only 37 inhabited. Home to indigenous tribes. Cellular Jail is historic freedom struggle site.",
+				"2": "Island Tourism Festival showcases local culture. Other celebrations include Independence Day at Cellular Jail, Beach festivals, and national holidays.",
+				"3": "Famous for shell craft, wood carving, coconut shell items, cane and bamboo products. Tribes create traditional artifacts and jewelry.",
+				"4": "Traditional tribal dances of indigenous communities are rarely performed publicly. Nicobari dance is performed during festivals by Nicobarese tribe.",
+				"5": "Seafood-based cuisine includes fish curry, coconut-based dishes, lobsters, crabs. Bengali, Tamil, and Telugu influences in food preparations.",
+				"6": "Tribes wear minimal traditional attire. Mainstream population wears casual tropical clothing. Nicobarese wear bark cloth traditionally.",
+				"7": "Famous for pristine beaches, coral reefs, water sports, marine life, Cellular Jail, scuba diving, Ross Island, and tropical natural beauty.",
+				"8": "Hindi, English, Bengali, Tamil, and Telugu are commonly spoken. Tribal languages include Jarawa and Sentinelese (uncontacted tribe language)."
+			}
+		},
+		{
+			"state_id": 30,
+			"state_name": "Chandigarh",
+			"type": "Union Territory",
+			"neighbors": ["Punjab", "Haryana"],
+			"info": {
+				"1": "First planned city in India designed by Le Corbusier. Serves as capital of both Punjab and Haryana. Cleanest and greenest city.",
+				"2": "Major celebrations include Chandigarh Carnival, Rose Festival, Mango Festival, Teej, Baisakhi, Lohri, and modern cultural events throughout year.",
+				"3": "Famous for Rock Garden (Nek Chand's art), modern architecture, sculptures, and contemporary art galleries. Focus on modern urban art forms.",
+				"4": "Cultural programs feature Bhangra, Giddha, and contemporary dance forms. Classical music and modern performances are regularly organized.",
+				"5": "Cosmopolitan food culture includes Punjabi cuisine, North Indian dishes, street food, international cuisines, and modern cafes.",
+				"6": "Modern urban clothing is standard. Traditional Punjabi attire worn during festivals - Salwar-Kameez for women, Kurta-Pajama for men.",
+				"7": "Famous for urban planning, Rock Garden, Sukhna Lake, Rose Garden, clean environment, quality of life, and architectural landmarks.",
+				"8": "Hindi, Punjabi, and English are widely spoken. Cosmopolitan city with diverse linguistic population from across India."
+			}
+		},
+		{
+			"state_id": 31,
+			"state_name": "Dadra and Nagar Haveli and Daman and Diu",
+			"type": "Union Territory",
+			"neighbors": ["Gujarat", "Maharashtra", "Arabian Sea"],
+			"info": {
+				"1": "Merger of two territories in 2020. Portuguese colony until 1961. Known for beaches, forts, and churches. Tax-free union territory.",
+				"2": "Major festivals include Nariyal Poornima (coconut festival), Christmas, Diwali, Holi, and local tribal festivals. Portuguese influence in celebrations.",
+				"3": "Famous for tribal handicrafts, bamboo work, cane furniture, pottery, and traditional fishing equipment. Limited but unique craft traditions.",
+				"4": "Tribal dances include Tarpa dance, Dhol dance, and Warli dance. Portuguese-influenced folk performances also occur during festivals.",
+				"5": "Cuisine blends Gujarati, Portuguese, and tribal flavors. Seafood dishes, bebinca, vindaloo, and traditional tribal preparations are popular.",
+				"6": "Tribal communities wear traditional attire. Urban areas show Portuguese influence. Mainstream clothing includes sarees and casual modern wear.",
+				"7": "Famous for beaches, Portuguese forts, churches, tribal culture, liquor industry, tax benefits, and tourism. Coastal union territory.",
+				"8": "Gujarati, Hindi, Konkani, and English are spoken. Portuguese influence remains in some older generation speakers."
+			}
+		},
+		{
+			"state_id": 32,
+			"state_name": "Delhi",
+			"type": "Union Territory",
+			"neighbors": ["Haryana", "Uttar Pradesh"],
+			"info": {
+				"1": "National Capital Territory with 1,400 years of history. Has been capital of multiple empires. Three UNESCO World Heritage Sites: Red Fort, Qutub Minar, Humayun's Tomb.",
+				"2": "Major celebrations include Republic Day parade, Diwali, Dussehra, Eid, Holi, Qutub Festival, and International Mango Festival. Cosmopolitan celebrations.",
+				"3": "Famous for traditional crafts like Zari work, ivory carving (now banned), meenakari jewelry, pottery, and contemporary art scene.",
+				"4": "Cultural performances include Kathak, contemporary dance, folk performances from various states. Vibrant cultural program throughout year.",
+				"5": "Diverse cuisine includes Mughlai dishes, street food (chaat, paranthas), butter chicken, kebabs, chole bhature, and international cuisines.",
+				"6": "Cosmopolitan dressing with traditional wear during festivals. Salwar-Kameez common for women. Western and ethnic fusion popular. Modern fashion hub.",
+				"7": "Famous for historical monuments, political center, shopping, street food, cultural diversity, metro system, and being India's capital.",
+				"8": "Hindi and English are official languages. Punjabi, Urdu widely spoken. Most cosmopolitan city with people speaking languages from across India."
+			}
+		},
+		{
+			"state_id": 33,
+			"state_name": "Jammu and Kashmir",
+			"type": "Union Territory",
+			"neighbors": ["Himachal Pradesh", "Punjab", "Ladakh", "Pakistan", "China"],
+			"info": {
+				"1": "Called 'Paradise on Earth' for scenic beauty. Dal Lake has houseboats and floating gardens. Produces world-famous Pashmina shawls. Strategic location.",
+				"2": "Major festivals include Eid, Navratri, Lohri, Baisakhi, Hemis Festival, Shivratri, and Tulip Festival. Multi-religious festival celebrations.",
+				"3": "Famous for Pashmina shawls, Kashmiri carpets, papier-mâché, walnut wood carving, crewel embroidery, silverware, and saffron production.",
+				"4": "Traditional dances include Rouf, Hafiza, Dumhal, Kud, Bhand Pather, and Dogri folk dances. Each region has distinct dance traditions.",
+				"5": "Wazwan (multi-course meal) is famous. Dishes include Rogan Josh, Yakhni, Gushtaba, Tabak Maaz, Kahwa tea, and Modur Pulao.",
+				"6": "Kashmiri women wear Pheran with headscarf. Men wear Pheran with skullcap. Pashmina shawls worn. Dogra and Ladakhi regions have distinct attire.",
+				"7": "Famous for Dal Lake, houseboats, Pashmina shawls, saffron, Mughal gardens, Kashmir Valley beauty, adventure tourism, and handicrafts.",
+				"8": "Urdu is official language. Kashmiri, Dogri, Hindi, and English widely spoken. Multiple languages reflect cultural diversity."
+			}
+		},
+		{
+			"state_id": 34,
+			"state_name": "Ladakh",
+			"type": "Union Territory",
+			"neighbors": ["Jammu and Kashmir", "Himachal Pradesh", "China", "Pakistan"],
+			"info": {
+				"1": "World's highest cold desert. Called 'Land of High Passes'. Has Pangong Lake and Nubra Valley. Strategic border region with unique Tibetan Buddhist culture.",
+				"2": "Major festivals include Losar (New Year), Hemis Festival (largest monastery festival), Ladakh Festival, Dosmoche, Sindhu Darshan, and Yuru Kabgyat.",
+				"3": "Famous for Thangka paintings, wood carving, carpets, pashmina products, metal work, traditional masks, and Buddhist artifacts.",
+				"4": "Traditional dances include Cham (masked monastery dance), Jabro, Shondol, Kompa Tsum-tsak. Performed during festivals in monasteries.",
+				"5": "Cuisine includes Thukpa, Momos, Skyu, Tingmo, butter tea, Khambir bread, and Chhutagi. Tibetan influence prominent. Limited vegetables.",
+				"6": "Traditional Goncha (robe) worn with Perak (turquoise headgear) by women. Men wear Goncha with colored sashes. Woolen clothes essential.",
+				"7": "Famous for Buddhist monasteries, Pangong Lake, Magnetic Hill, adventure tourism, Khardung La pass, stunning landscapes, and unique culture.",
+				"8": "Ladakhi, Hindi, Urdu, and English are spoken. Tibetan script used. Balti and Purgi dialects in different regions. Multiple languages coexist."
+			}
+		},
+		{
+			"state_id": 35,
+			"state_name": "Lakshadweep",
+			"type": "Union Territory",
+			"neighbors": ["Arabian Sea", "Kerala"],
+			"info": {
+				"1": "India's smallest union territory. Has 36 islands with only 10 inhabited. Coral reef islands with pristine beaches. No snakes on any island.",
+				"2": "Major festivals include Eid celebrations, Independence Day, Republic Day, and local cultural events. Islamic traditions predominate.",
+				"3": "Famous for coir products, coconut craft, shell craft, boat building, and traditional fishing equipment. Limited but unique island crafts.",
+				"4": "Traditional dances include Lava dance, Kolkali, and Parichakali. Performed during festivals and celebrations showcasing island culture.",
+				"5": "Seafood-based cuisine includes tuna dishes, coconut-based curries, octopus preparations, and traditional mas preparations. Rice is staple.",
+				"6": "Men wear lungi with shirt. Women wear traditional dress with headscarves. Islamic modest dressing followed. Colorful traditional attire during festivals.",
+				"7": "Famous for coral reefs, lagoons, marine biodiversity, water sports, pristine beaches, scuba diving, and isolated tropical paradise beauty.",
+				"8": "Malayalam is widely spoken. Mahl and Dhivehi (Maldivian) are local languages. English and Hindi also used."
+			}
+		},
+		{
+			"state_id": 36,
+			"state_name": "Puducherry",
+			"type": "Union Territory",
+			"neighbors": ["Tamil Nadu", "Andhra Pradesh", "Kerala", "Bay of Bengal"],
+			"info": {
+				"1": "Former French colony until 1954. Consists of four regions: Puducherry, Karaikal, Mahe, Yanam. French colonial architecture and culture well-preserved.",
+				"2": "Major festivals include Bastille Day (French National Day), Mascarade (street festival), Pongal, Diwali, Christmas, and various Tamil festivals.",
+				"3": "Famous for Auroville handicrafts, handmade paper, pottery, leather goods, French-style art, and traditional Tamil crafts. Blend of cultures.",
+				"4": "Cultural performances include Bharatanatyam, French ballet, contemporary dance, and Tamil folk dances. Fusion of French and Indian traditions.",
+				"5": "Cuisine blends French and Tamil flavors. Dishes include Bouillabaisse, Croissants, Coq au vin, Dosa, Idli, seafood, and French pastries.",
+				"6": "Coastal casual clothing common. Traditional Tamil attire during festivals. French influence visible in fashion. Sarees and modern wear prevalent.",
+				"7": "Famous for French colonial architecture, Auroville, beaches, spiritual tourism, French Quarter, heritage buildings, and Indo-French culture blend.",
+				"8": "Tamil and French are official languages. English widely spoken. Malayalam and Telugu in respective enclaves. Multilingual union territory."
+			}
+		}
+	]
+}

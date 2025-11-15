@@ -1,0 +1,44 @@
+{
+  "andhra pradesh": {
+    "name": "Andhra Pradesh",
+    "type": "State",
+    "neighbors": [
+      "Telangana",
+      "Odisha",
+      "Karnataka",
+      "Tamil Nadu",
+      "Chhattisgarh"
+    ],
+    "info": {
+      "geography": "Andhra Pradesh has the longest coastline in India (974 km). Tirupati temple receives more visitors than Vatican and Mecca combined. The state is home to the world's largest banyan tree in Kadiri.",
+      "festivals": "Major festivals include Ugadi (Telugu New Year), Sankranti, Dasara, and Brahmotsavam at Tirupati. The Deccan Festival showcases arts and culture. Lumbini Festival celebrates Buddhist heritage.",
+      "crafts": "Famous for Kalamkari (hand-painted fabric art), Budithi Brassware, Etikoppaka wooden toys, Kondapalli toys, and Nirmal paintings. These traditional crafts are centuries old.",
+      "dance": "Kuchipudi is the classical dance form originating from Krishna district. Other folk dances include Dappu, Tappeta Gullu, Veeranatyam, and Butta Bommalu (shadow puppetry dance).",
+      "cuisine": "Renowned for spicy cuisine including Hyderabadi Biryani, Gongura Pachadi, Pulihora, Pesarattu, Gutti Vankaya, Boti Curry, and Pootharekulu sweet. Famous for pickles and chutneys.",
+      "attire": "Women wear Pattu sarees (silk sarees) and Langa Voni. Men traditionally wear Pancha (dhoti) and Jubba. Gadwal and Pochampally sarees are world-famous handloom products.",
+      "famous_for": "Famous for Tirupati Balaji Temple, IT industry in Visakhapatnam, Araku Valley coffee, Buddhist sites at Amaravati, beaches, and being India's largest rice producer.",
+      "language": "Telugu is the official and primary language. English and Urdu are also widely spoken. Telugu is one of the classical languages of India with rich literary heritage."
+    }
+  },
+  "arunachal pradesh": {
+    "name": "Arunachal Pradesh",
+    "type": "State",
+    "neighbors": [
+      "Assam",
+      "Nagaland",
+      "China",
+      "Myanmar",
+      "Bhutan"
+    ],
+    "info": {
+      "geography": "Called 'Land of Rising Sun' as sunrise happens first here in India. Home to over 26 major tribes and 100 sub-tribes. Has more than 500 species of orchids.",
+      "festivals": "Losar (Tibetan New Year), Mopin, Solung, Dree, Si-Donyi, and Reh festivals are celebrated. Each tribe has unique festivals celebrating harvest, nature, and ancestors.",
+      "crafts": "Famous for Thangka paintings, wood carving, bamboo and cane craft, carpet weaving, and traditional masks. Monpa tribe creates beautiful Buddhist art and scroll paintings.",
+      "dance": "Folk dances include Bardo Chham (masked dance), Aji Lamu, Pasi Kongki, Ponung, and Popir dance. Most dances are performed during festivals and rituals.",
+      "cuisine": "Cuisine includes Thukpa, Momos, Apong (rice beer), Pika Pila, bamboo shoot dishes, Lukter, Ngatok, and various meat preparations. Food is simple and organic.",
+      "attire": "Traditional attire includes colorful woven jackets, skirts with intricate designs. Sherdukpen women wear Chupa. Men wear tunics and wraparound garments called Tongpen.",
+      "famous_for": "Famous for Tawang Monastery (largest in India), pristine natural beauty, biodiversity, tribal culture, Buddhist heritage, adventure tourism, and strategic border location.",
+      "language": "No single dominant language - major languages include Nyishi, Adi, Galo, Apatani, and English. Hindi serves as lingua franca. Each tribe has distinct language."
+    }
+  }
+}
